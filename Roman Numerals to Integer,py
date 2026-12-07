@@ -17,4 +17,8 @@ def roman_to_int(s: str) -> int:
 
 # Example usage
 print(roman_to_int("III"))
- # Output: 3
+ # Output: 3s
+print(roman_to_int("LVIII"))   
+# Output: 58
+print(roman_to_int("MCMXCIV")) 
+# Output: 1994
